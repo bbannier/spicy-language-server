@@ -1621,7 +1621,7 @@ dependencies = [
 [[package]]
 name = "tree-sitter-spicy"
 version = "0.0.1"
-source = "git+https://github.com/bbannier/tree-sitter-spicy#b1168923731361bfe9c4e76bae03ca847b73ef47"
+source = "git+https://github.com/bbannier/tree-sitter-spicy#77c2f0c1bfbf4691fa26556f3bb651d58211fd4f"
 dependencies = [
  "cc",
  "tree-sitter-language",
